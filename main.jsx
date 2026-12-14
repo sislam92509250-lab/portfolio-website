@@ -238,6 +238,60 @@ function Section({ id, title = id, children }) {
     </section>
   );
 }
+const contactEmail = "sislam92509250@gmail.com";
+
+function ContactEmail() {
+  const [copyStatus, setCopyStatus] = useState("");
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(contactEmail);
+      setCopyStatus("Email copied!");
+    } catch {
+      const field = document.createElement("textarea");
+      field.value = contactEmail;
+      field.style.position = "fixed";
+      field.style.opacity = "0";
+      document.body.appendChild(field);
+      field.select();
+      let copied = false;
+      try {
+        copied = document.execCommand("copy");
+      } catch {
+        // Clipboard access can be restricted by the browser.
+      } finally {
+        field.remove();
+      }
+      setCopyStatus(
+        copied
+          ? "Email copied!"
+          : "Please select and copy the email address above.",
+      );
+    }
+  }
+  return (
+    <>
+      <a
+        className="email"
+        href={`mailto:${contactEmail}?subject=Portfolio%20Inquiry`}
+      >
+        {contactEmail} <ArrowUpRight />
+      </a>
+      <div className="mt-3 flex flex-wrap items-center gap-3">
+        <button
+          type="button"
+          className="pill cursor-pointer"
+          onClick={copyEmail}
+        >
+          Copy Email
+        </button>
+        <span role="status" className="text-sm font-semibold">
+          {copyStatus}
+        </span>
+      </div>
+    </>
+  );
+}
+
 function App() {
   return (
     <MotionConfig reducedMotion="user">
@@ -335,9 +389,7 @@ function App() {
           </Reveal>
         </Section>
         <Section id="Contact" title="Get in touch">
-          <a className="email" href="mailto:sislam92509250@gmail.com">
-            sislam92509250@gmail.com <ArrowUpRight />
-          </a>
+          <ContactEmail />
           <div className="links">
             {profiles.map((p, i) => (
               <Profile key={p[0]} i={i} />
