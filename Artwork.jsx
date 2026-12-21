@@ -1,11 +1,11 @@
 import React from "react";
-import { FaJava } from "react-icons/fa";
-import { SiUnity, SiReact, SiTailwindcss, SiSupabase } from "react-icons/si";
+import { SiNextdotjs, SiUnity, SiReact, SiTailwindcss, SiSupabase } from "react-icons/si";
 
 const stacks = [
   [
-    [FaJava, "Java"],
-    [null, "JavaFX"],
+    [SiNextdotjs, "Next.js"],
+    [SiReact, "React"],
+    [SiSupabase, "Supabase"],
   ],
   [[SiUnity, "Unity"]],
   [

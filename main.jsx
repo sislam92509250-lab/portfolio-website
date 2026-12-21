@@ -53,9 +53,20 @@ const contests = [
 ];
 const projects = [
   [
-    "Student Management System",
-    "Java · JavaFX",
-    "I built a JavaFX desktop app for managing student records. I modeled each student as a Java object to keep related fields together. File handling lets users save records and reopen them in a later session. The JavaFX interface adapts as the window changes size.",
+    "Peer Board",
+    "Next.js · React · Supabase",
+    <>
+      An interactive online whiteboard and drawing app where users can sketch,
+      draw freely, and erase precisely.
+      <span className="mt-4 flex flex-wrap gap-5 font-semibold text-[#fff9ef]">
+        <a href="https://peerboard-khaki.vercel.app" target="_blank" rel="noreferrer">
+          Live demo <ArrowUpRight size={15} />
+        </a>
+        <a href="https://github.com/sislam92509250-lab/peerboard" target="_blank" rel="noreferrer">
+          GitHub <ArrowUpRight size={15} />
+        </a>
+      </span>
+    </>,
   ],
   [
     "Role-Playing Game",
