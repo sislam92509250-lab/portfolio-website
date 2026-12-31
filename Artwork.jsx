@@ -7,7 +7,7 @@ const stacks = [
     [SiReact, "React"],
     [SiSupabase, "Supabase"],
   ],
-  [[SiUnity, "Unity"]],
+    [[SiNextdotjs, "Next.js"], [SiReact, "React"], [SiSupabase, "Supabase"]],
   [
     [SiReact, "React"],
     [SiTailwindcss, "Tailwind"],
