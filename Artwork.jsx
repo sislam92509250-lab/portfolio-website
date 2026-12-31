@@ -1,5 +1,5 @@
 import React from "react";
-import { SiNextdotjs, SiUnity, SiReact, SiTailwindcss, SiSupabase } from "react-icons/si";
+import { SiNextdotjs, SiReact, SiSupabase, SiAndroid, SiKotlin, SiJetpackcompose } from "react-icons/si";
 
 const stacks = [
   [
@@ -9,9 +9,9 @@ const stacks = [
   ],
     [[SiNextdotjs, "Next.js"], [SiReact, "React"], [SiSupabase, "Supabase"]],
   [
-    [SiReact, "React"],
-    [SiTailwindcss, "Tailwind"],
-    [SiSupabase, "Supabase"],
+    [SiAndroid, "Android"],
+    [SiKotlin, "Kotlin"],
+    [SiJetpackcompose, "Compose"],
   ],
 ];
 export default function Artwork({ kind }) {

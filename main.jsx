@@ -69,9 +69,23 @@ const projects = [
     </>,
   ],
   [
-    "Smart University Course Planner",
-    "React · Vite · Tailwind CSS · Supabase",
-    "I built a course planner with React and Vite, using Tailwind CSS for the interface and Supabase for course data. Students can search for classes and add them to a weekly timetable. The planner flags overlapping class times so students can revise their choices before exporting the schedule as a PDF.",
+    "SwipeTask — Minimal Android Task Manager",
+    "Android App · Kotlin",
+    <>
+      Minimal, offline-first Android task manager built for speed and low battery
+      usage. Features right-swipe Done/Snooze gestures, custom weekly reminder
+      loops with multiple time slots per day, category management, bulk
+      completed-task cleanup, and customizable typography. Built with Kotlin,
+      Jetpack Compose, Room (SQLite), and AlarmManager.
+      <span className="mt-4 flex flex-wrap gap-5 font-semibold text-[#fff9ef]">
+        <a href="https://github.com/sislam92509250-lab/SwipeTask/releases/latest" target="_blank" rel="noreferrer">
+          Download APK <ArrowUpRight size={15} />
+        </a>
+        <a href="https://github.com/sislam92509250-lab/SwipeTask" target="_blank" rel="noreferrer">
+          GitHub <ArrowUpRight size={15} />
+        </a>
+      </span>
+    </>,
   ],
 ];
 const skills = [
