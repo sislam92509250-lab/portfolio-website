@@ -53,7 +53,7 @@ const contests = [
 ];
 const projects = [
     ["JATRA", "Next.js · React · TypeScript · Three.js · Supabase", React.createElement(React.Fragment, null, "A Bangladesh intercity travel demo for comparing services, viewing journeys from a selected seat in 3D, and creating a demo boarding pass. Payments and tickets are simulated.", React.createElement("span", { className: "mt-4 flex flex-wrap gap-5 font-semibold text-[#fff9ef]" }, React.createElement("a", { href: "https://jatra-final.vercel.app", target: "_blank", rel: "noreferrer" }, "Live demo ", React.createElement(ArrowUpRight, { size: 15 })), React.createElement("a", { href: "https://github.com/sislam92509250-lab/JATRA-Final", target: "_blank", rel: "noreferrer" }, "GitHub ", React.createElement(ArrowUpRight, { size: 15 }))))],
-    [Peer Board",
+    ["Peer Board",
     "Next.js · React · Supabase",
     <>
       An interactive online whiteboard and drawing app where users can sketch,
