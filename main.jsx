@@ -32,6 +32,7 @@ const pages = [
   "About",
   "Contact",
 ];
+
 const profiles = [
   ["LinkedIn", "https://www.linkedin.com/in/soriful-islam-157624370/"],
   ["GitHub", "https://github.com/sislam92509250-lab"],
@@ -41,6 +42,7 @@ const profiles = [
   ["AtCoder", "https://atcoder.jp/users/YellowSnowMan"],
   ["A2OJ", "https://a2oj.com/profile?Username=YellowSnowMan"],
 ];
+
 const contests = [
   ["66th", "CUET IUPC 2025"],
   ["96th", "BUET IUPC"],
@@ -51,18 +53,60 @@ const contests = [
   ["43rd", "BUBT Collaborative Programming Contest"],
   ["15th", "AUST Programming Contest"],
 ];
+
 const projects = [
-    ["JATRA", "Next.js · React · TypeScript · Three.js · Supabase", React.createElement(React.Fragment, null, "A Bangladesh intercity travel demo for comparing services, viewing journeys from a selected seat in 3D, and creating a demo boarding pass. Payments and tickets are simulated.", React.createElement("span", { className: "mt-4 flex flex-wrap gap-5 font-semibold text-[#fff9ef]" }, React.createElement("a", { href: "https://jatra-final.vercel.app", target: "_blank", rel: "noreferrer" }, "Live demo ", React.createElement(ArrowUpRight, { size: 15 })), React.createElement("a", { href: "https://github.com/sislam92509250-lab/JATRA-Final", target: "_blank", rel: "noreferrer" }, "GitHub ", React.createElement(ArrowUpRight, { size: 15 }))))],
-    ["Peer Board",
+  [
+    "JATRA",
+    "Next.js · React · TypeScript · Three.js · Supabase",
+    React.createElement(
+      React.Fragment,
+      null,
+      "A Bangladesh intercity travel demo for comparing services, viewing journeys from a selected seat in 3D, and creating a demo boarding pass. Payments and tickets are simulated.",
+      React.createElement(
+        "span",
+        { className: "mt-4 flex flex-wrap gap-5 font-semibold text-[#fff9ef]" },
+        React.createElement(
+          "a",
+          {
+            href: "https://jatra-final.vercel.app",
+            target: "_blank",
+            rel: "noreferrer",
+          },
+          "Live demo ",
+          React.createElement(ArrowUpRight, { size: 15 }),
+        ),
+        React.createElement(
+          "a",
+          {
+            href: "https://github.com/sislam92509250-lab/JATRA-Final",
+            target: "_blank",
+            rel: "noreferrer",
+          },
+          "GitHub ",
+          React.createElement(ArrowUpRight, { size: 15 }),
+        ),
+      ),
+    ),
+  ],
+  [
+    "Peer Board",
     "Next.js · React · Supabase",
     <>
       An interactive online whiteboard and drawing app where users can sketch,
       draw freely, and erase precisely.
       <span className="mt-4 flex flex-wrap gap-5 font-semibold text-[#fff9ef]">
-        <a href="https://peerboard-khaki.vercel.app" target="_blank" rel="noreferrer">
+        <a
+          href="https://peerboard-khaki.vercel.app"
+          target="_blank"
+          rel="noreferrer"
+        >
           Live demo <ArrowUpRight size={15} />
         </a>
-        <a href="https://github.com/sislam92509250-lab/peerboard" target="_blank" rel="noreferrer">
+        <a
+          href="https://github.com/sislam92509250-lab/peerboard"
+          target="_blank"
+          rel="noreferrer"
+        >
           GitHub <ArrowUpRight size={15} />
         </a>
       </span>
@@ -78,16 +122,25 @@ const projects = [
       completed-task cleanup, and customizable typography. Built with Kotlin,
       Jetpack Compose, Room (SQLite), and AlarmManager.
       <span className="mt-4 flex flex-wrap gap-5 font-semibold text-[#fff9ef]">
-        <a href="https://github.com/sislam92509250-lab/SwipeTask/releases/latest" target="_blank" rel="noreferrer">
+        <a
+          href="https://github.com/sislam92509250-lab/SwipeTask/releases/latest"
+          target="_blank"
+          rel="noreferrer"
+        >
           Download APK <ArrowUpRight size={15} />
         </a>
-        <a href="https://github.com/sislam92509250-lab/SwipeTask" target="_blank" rel="noreferrer">
+        <a
+          href="https://github.com/sislam92509250-lab/SwipeTask"
+          target="_blank"
+          rel="noreferrer"
+        >
           GitHub <ArrowUpRight size={15} />
         </a>
       </span>
     </>,
   ],
 ];
+
 const skills = [
   ["Languages", "Java, C++, C"],
   ["Tools & technologies", "JavaFX, Git, VS Code, Unity"],
@@ -96,6 +149,7 @@ const skills = [
     "Data Structures, Algorithms, Object-Oriented Programming, Structured Programming",
   ],
 ];
+
 function Profile({ i }) {
   const [name, url] = profiles[i];
   return (
@@ -105,10 +159,12 @@ function Profile({ i }) {
     </a>
   );
 }
+
 function Nav() {
   const [open, set] = useState(false),
     [active, select] = useState("Home"),
     [dark, shade] = useState(false);
+
   useEffect(() => {
     function update() {
       shade(scrollY > 40);
@@ -135,6 +191,7 @@ function Nav() {
       window.removeEventListener("keydown", close);
     };
   }, []);
+
   return (
     <header className={dark || open ? "dark" : ""}>
       <a className="logo" href="#Home" onClick={() => set(false)}>
@@ -165,6 +222,7 @@ function Nav() {
     </header>
   );
 }
+
 function Reveal({ children, delay = 0, ...props }) {
   return (
     <motion.div
@@ -178,6 +236,7 @@ function Reveal({ children, delay = 0, ...props }) {
     </motion.div>
   );
 }
+
 function Hero() {
   return (
     <section id="Home">
@@ -229,10 +288,12 @@ function Hero() {
     </section>
   );
 }
+
 function Counter({ value }) {
   let ref = useRef(),
     seen = useInView(ref, { once: true }),
     reduce = useReducedMotion();
+
   useEffect(() => {
     if (seen && !reduce) {
       const a = animate(0, value, {
@@ -243,8 +304,10 @@ function Counter({ value }) {
       return () => a.stop();
     }
   }, [seen, reduce, value]);
+
   return <span ref={ref}>{value}</span>;
 }
+
 function Section({ id, title = id, children }) {
   return (
     <section id={id}>
@@ -258,10 +321,12 @@ function Section({ id, title = id, children }) {
     </section>
   );
 }
+
 const contactEmail = "sislam92509250@gmail.com";
 
 function ContactEmail() {
   const [copyStatus, setCopyStatus] = useState("");
+
   async function copyEmail() {
     try {
       await navigator.clipboard.writeText(contactEmail);
@@ -288,6 +353,7 @@ function ContactEmail() {
       );
     }
   }
+
   return (
     <>
       <a
@@ -423,4 +489,5 @@ function App() {
     </MotionConfig>
   );
 }
+
 createRoot(document.getElementById("root")).render(<App />);
