@@ -113,7 +113,7 @@ const projects = [
     </>,
   ],
   [
-    "SwipeTask",
+    "SwipeTask — Minimal Android Task Manager",
     "Android App · Kotlin",
     <>
       Minimal, offline-first Android task manager built for speed and low battery
@@ -444,6 +444,9 @@ function App() {
               </Reveal>
             ))}
           </div>
+          <div className="links">
+            <Profile i={1} />
+          </div>
         </Section>
         <Section id="Skills" title="Technical skills">
           {skills.map(([k, v]) => (
@@ -466,10 +469,10 @@ function App() {
               in the 2025 ICPC regional contest.
             </p>
             <p>
-              I built Smart University Course Planner with React and Supabase
-              to help students see which courses fit together. They can try
-              different schedules, spot conflicts, and export their timetable
-              as a PDF.
+              Outside contests, I enjoy building web and Android apps. I built
+              JATRA to compare travel options in Bangladesh, Peer Board to
+              sketch ideas online, and SwipeTask to manage tasks offline
+              with a swipe.
             </p>
           </Reveal>
         </Section>
