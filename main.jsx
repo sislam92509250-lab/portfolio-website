@@ -113,7 +113,7 @@ const projects = [
     </>,
   ],
   [
-    "SwipeTask — Minimal Android Task Manager",
+    "SwipeTask",
     "Android App · Kotlin",
     <>
       Minimal, offline-first Android task manager built for speed and low battery
@@ -443,9 +443,6 @@ function App() {
                 </article>
               </Reveal>
             ))}
-          </div>
-          <div className="links">
-            <Profile i={1} />
           </div>
         </Section>
         <Section id="Skills" title="Technical skills">
