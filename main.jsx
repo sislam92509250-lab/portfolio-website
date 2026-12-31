@@ -397,14 +397,26 @@ function App() {
         <Section id="About" title="About me">
           <Reveal>
             <p className="lead">
-              I’m Soriful, a fourth-year CSE student at UIU. In programming
-              contests, I enjoy finding the one observation that makes a problem
-              simpler. I bring that same curiosity to software, from organizing
-              student records to catching class conflicts before registration.
+              I’m <strong>Soriful Islam</strong>, a fourth-year Computer Science
+              &amp; Engineering student at United International University (
+              <strong>CGPA: 3.92</strong>) and an{" "}
+              <strong>ICPC Regionalist 2025</strong>. With{" "}
+              <strong>1,000+ algorithmic problems solved</strong> across
+              Codeforces, LeetCode, and CodeChef—and experience as an{" "}
+              <strong>Undergraduate Teaching Assistant (UGA)</strong>—I love
+              turning complex problems into clean, scalable software.
             </p>
             <p>
-              I’m looking for an internship or entry-level role where I can
-              learn from other engineers and build tools people use.
+              I specialize in <strong>Java, C++, and C</strong> with strong
+              foundations in{" "}
+              <strong>Data Structures, Algorithms, and OOP</strong>, and I enjoy
+              building practical desktop, web, and mobile applications. I’m
+              currently{" "}
+              <strong>
+                seeking software engineering internships or entry-level roles
+              </strong>{" "}
+              where I can contribute immediately, learn from strong engineers,
+              and grow with a team.
             </p>
           </Reveal>
         </Section>
