@@ -463,14 +463,16 @@ function App() {
         <Section id="About" title="About me">
           <Reveal>
             <p className="lead">
-              I’m Soriful, a fourth-year CSE student at UIU. In programming
-              contests, I enjoy finding the one observation that makes a problem
-              simpler. I bring that same curiosity to software, from organizing
-              student records to catching class conflicts before registration.
+              I’m Soriful Islam, a Computer Science and Engineering student at
+              United International University and an undergraduate teaching
+              assistant. I’ve solved over 1,000 programming problems and competed
+              in the 2025 ICPC regional contest.
             </p>
             <p>
-              I’m looking for an internship or entry-level role where I can
-              learn from other engineers and build tools people use.
+              I built Smart University Course Planner with React and Supabase
+              to help students see which courses fit together. They can try
+              different schedules, spot conflicts, and export their timetable
+              as a PDF.
             </p>
           </Reveal>
         </Section>
